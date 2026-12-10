@@ -106,5 +106,5 @@ theme: butterfly
 ## Docs: https://hexo.io/docs/one-command-deployment
 deploy:
   type: git
-  repo: git@github.com:hesong66/hesong66.github.io.git
+  repo: https://github.com/hesong66/hesong66.github.io.git
   branch: main

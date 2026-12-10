@@ -1079,15 +1079,15 @@ css_prefix: true
 inject:
   head:
     - <link rel="stylesheet" href="/css/theme-custom.css">
-    - <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.css">
+    - <link rel="stylesheet" href="/lib/aplayer/APlayer.min.css">
   bottom:
     - <script src="/js/random-bg.js"></script>
     - <script src="/js/sakura.js"></script>
     - <script src="/js/rainbow-text.js"></script>
     - <script src="/js/quotes.js"></script>
-    - <script src="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.js"></script>
-    - <script src="https://cdn.jsdelivr.net/npm/meting@2.0.1/dist/Meting.min.js"></script>
-    - <meting-js server="netease" type="playlist" id="3173908477" fixed="true" autoplay="false" volume="0.4" theme="#FFC9A6"></meting-js>
+    - <script src="/lib/aplayer/APlayer.min.js"></script>
+    - <script src="/lib/meting/Meting.min.js"></script>
+    - <meting-js server="netease" type="playlist" id="2619366284" api="https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r" fixed="true" autoplay="false" volume="0.4" theme="#FFC9A6"></meting-js>
     - <script src="https://cdn.jsdelivr.net/gh/stevenjoezhang/live2d-widget@latest/autoload.js"></script>
 
 # CDN Settings
@@ -1130,7 +1130,7 @@ CDN:
     # fancybox:
     # fancybox_css:
     # fireworks:
-    # fontawesome:
+    fontawesome: /lib/fontawesome/css/all.min.css
     # gitalk:
     # gitalk_css:
     # giscus:
